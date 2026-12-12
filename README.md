@@ -1,6 +1,8 @@
-# Uncharted 4 — PS4 Pro 60 FPS Patch
+# Uncharted 4 — PS4 Pro 60 FPS | Checkerboard Performance Edition
 
 **v2.0 · GoldHEN · CUSA00341 · Update 01.33**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An unofficial performance modification for Uncharted 4: A Thief's End on PS4 Pro. It automatically selects the game's existing 1080p checkerboard rendering mode, unlocks the frame rate and requests triple buffering. No developer menu interaction is required.
 
@@ -63,6 +65,10 @@ The public XML preserves all four custom v2.0 presets and their memory writes. M
 
 This is an independent, unofficial project, not an official Illusion, Naughty Dog, Sony or GoldHEN release. No game executable, game assets or firmware are distributed.
 
-The upstream repository does not declare a license at the time of publication. A formal license for this adaptation has not yet been selected; public visibility is not a blanket permission to redistribute third-party material.
+## License
+
+Original project contributions, including original patch modifications and documentation, are licensed under the [MIT License](LICENSE) to the extent BigDyno holds the relevant rights. Third-party material and rights are not granted under this license.
+
+The upstream PS-Game-Patch repository does not declare a license as of December 11, 2026. Attribution does not establish redistribution or relicensing permission. Any third-party material incorporated into a future contribution must have its own applicable permission. No rights to the game, its executable, assets, trademarks, or other third-party software are granted.
 
 See the [changelog](CHANGELOG.md) and [contribution guide](CONTRIBUTING.md).
