@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standalone v2.0 performance presets. Prior research: illusion / PS-Game-Patch.
+     Only CUSA00341 v01.33 on PS4 Pro tested. Enable one preset at a time. -->
+<Patch>
+    <TitleID>
+        <ID>CUSA00341</ID>
+    </TitleID>
+    <Metadata Title="Uncharted 4: A Thief's End"
+              Name="Pro - 1080p Checkerboard + Uncapped FPS"
+              Note="Automatic checkerboard mode; frame lock and buffering overrides. Known terrain shadow artifacts."
+              Author="BigDyno (custom adaptation)"
+              PatchVer="2.0" AppVer="01.33" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00616E98" Value="B80300000090"/>
+            <Line Type="bytes" Address="0x01C68033" Value="C783DC2F000000000000"/>
+            <Line Type="bytes" Address="0x014BC843" Value="C780500C000001000000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Uncharted 4: A Thief's End"
+              Name="Pro - 1080p Checkerboard (Diagnostic)"
+              Note="Mode selector only; original frame lock and buffering."
+              Author="BigDyno (custom adaptation)"
+              PatchVer="2.0" AppVer="01.33" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00616E98" Value="B80300000090"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Uncharted 4: A Thief's End"
+              Name="Pro - Base Mode + Uncapped FPS (Fallback)"
+              Note="Native Base Mode fallback; lower performance but no observed checkerboard terrain artifacts."
+              Author="BigDyno (custom adaptation)"
+              PatchVer="2.0" AppVer="01.33" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x00616E9B" Value="31C090"/>
+            <Line Type="bytes" Address="0x01C68033" Value="C783DC2F000000000000"/>
+            <Line Type="bytes" Address="0x014BC843" Value="C780500C000001000000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Uncharted 4: A Thief's End"
+              Name="Diagnostic - FPS Unlock + Triple Buffering"
+              Note="Original rendering mode; FPS and buffering overrides only."
+              Author="BigDyno (custom adaptation)"
+              PatchVer="2.0" AppVer="01.33" AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x01C68033" Value="C783DC2F000000000000"/>
+            <Line Type="bytes" Address="0x014BC843" Value="C780500C000001000000"/>
+        </PatchList>
+    </Metadata>
+</Patch>
